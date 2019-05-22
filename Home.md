@@ -1,1 +1,3 @@
 # MeetBrite wiki
+[MVP List](https://github.com/robinbshrestha/MeetBrite/wiki/MVP-List)
+[Schema](https://github.com/robinbshrestha/MeetBrite/wiki/Schema)
