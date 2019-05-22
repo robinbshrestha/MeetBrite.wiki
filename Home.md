@@ -1,1 +1,1 @@
-# Welcome to the MeetBrite wiki!
+# MeetBrite wiki
