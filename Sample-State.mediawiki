@@ -1,0 +1,62 @@
+
+  {
+     entities: {
+     users: {
+      1: {
+        id: 1,
+        username: "johndoe19",
+        email: "johndoe@gmail.com",
+        location: "New York, NY"
+        group_id: [1,2],
+        event_id: [1,2],
+      },
+      2: {
+        id: 2,
+        username: "janedoe22",
+        email: "janedoe22@yahoo.com",
+        location: "San Francisco, CA"
+        group_id: [3,4],
+        event_id: [5,6],  
+      }
+    },
+     groups: {
+      1: {
+        id: 1,
+        title: "Michigan State Alumni Group",
+        description: "A group for graduates from  Michigan State University",
+        location: "New York, NY",
+        organizer_id: 10,
+      },
+      2: {
+        id: 2,
+        title: "Cat Lovers",
+        description: "A cat lovers unite!",
+        location: "San Francisco, CA",
+        organizer_id: 12,
+      },
+     events: {
+      1: {
+        id: 1,
+        group_id: 1
+        name: "MSU Final Four Viewing Party",
+        description: "Come watch the Final Four game with fellow Spartans!",
+        location: "New York, NY",
+        date: 06/01/2019
+      },
+      2: {
+        id: 1,
+        group_id: 1
+        name: "Cat meet and greet!",
+        description: "Cat lovers unite! Bring your cat to Delores Park for a meet and greet.",
+        location: "San Francisco, CA",
+        date: 06/07/2019
+      },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { currentUserId: 1 }
+}
