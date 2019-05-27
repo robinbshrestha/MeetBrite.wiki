@@ -2,7 +2,7 @@
 | Column Name       | Data Type| Details  |
 | ------------- |-------------| -----|
 | id     | integer | not null, primary key |
-| username     | string     |   not null, indexed |
+| name     | string     |   not null, indexed |
 | email | string      |    not null, indexed, unique |
 | password_digest	     | string | not null |
 | session_token	     | string     |   not null, indexed, unique |
@@ -27,10 +27,13 @@
 | ------------- |-------------| -----|
 |id|	integer|	not null, primary key
 |group_id|	integer|	not null, indexed, foreign key
+|host_id|	integer|	not null, indexed, foreign key
 |name|	string|	not null|
 |description|	text|	not null
 |location|	text|	not null
 |date|	date|	not null
+|start_time|	datetime|	not null
+|end_time|	datetime|	not null
 |created_at|	datetime|	not null
 |updated_at|	datetime|	not null
 
@@ -38,8 +41,8 @@
 | Column Name       | Data Type| Details  |
 | ------------- |-------------| -----|
 |id|	integer|	primary key
-|user_id|	integer|	not null, foreign key
-|group_id|	integer|	not null, foreign key
+|user_id|	integer|	not null, foreign key, indexed
+|group_id|	integer|	not null, foreign key, indexed
 |created_at|	datetime|	not null
 |updated_at|	datetime|	not null
 
