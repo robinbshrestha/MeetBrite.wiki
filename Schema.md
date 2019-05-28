@@ -9,8 +9,8 @@
 | password_digest | string     | not null |
 | created_at	| datetime      |    not null |
 | updated_at	| datetime      |    not null |
-index on location_id and name
-index on email and session_token unique: true
+* index on location_id and name
+* index on email and session_token unique: true
 
 ## Groups
 | Column Name       | Data Type| Details  |
