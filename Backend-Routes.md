@@ -22,10 +22,10 @@
 
 ### `events`
 + `GET /api/events` - lists events
-+ `GET /api/events/:id` - returns a event
-+ `POST /api/events` - creates a event
-+ `PATCH /api/events/:id` - edit a event
-+ `DELETE /api/events/:id` - remove a event
++ `GET /api/groups/group_id/events/:id` - returns a event
++ `POST /api/groups/group_id/events` - creates a event
++ `PATCH /api/groups/group_id/events/:id` - edit a event
++ `DELETE /api/groups/group_id/events/:id` - remove a event
 
 ### `memberships`
 + `POST /api/memberships` - join a group
