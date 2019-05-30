@@ -6,17 +6,22 @@
         id: 1,
         username: "johndoe19",
         email: "johndoe@gmail.com",
-        location: "New York, NY"
-        group_id: [1,2],
-        event_id: [1,2],
+        location: [1]
+        groupOrgId: [1, 2],
+        groupMemId: [6, 7],
+        eventHostId: [12, 13],
+        eventRsvpId: [1, 2]
+      
       },
       2: {
         id: 2,
         username: "janedoe22",
         email: "janedoe22@yahoo.com",
-        location: "San Francisco, CA"
-        group_id: [3,4],
-        event_id: [5,6],  
+        location: 1,
+        groupOrgId: [6, 7],
+        groupMemId: [9, 10],
+        eventHostId: [15, 18],
+        eventRsvpId: [4, 5]
       }
     },
      groups: {
@@ -24,32 +29,47 @@
         id: 1,
         title: "Michigan State Alumni Group",
         description: "A group for graduates from  Michigan State University",
-        location: "New York, NY",
-        organizer_id: 10,
+        location: 1,
+        organizerId: 10,
+        memberId: [3, 4, 6],
+        memberCount: 3,
+        eventId: [3]
       },
       2: {
         id: 2,
         title: "Cat Lovers",
         description: "A cat lovers unite!",
-        location: "San Francisco, CA",
-        organizer_id: 12,
+        location: 2,
+        organizerId: 16,
+        memberId: [3, 4, 6, 8],
+        memberCount: 4,
+        eventId: [9]
       },
      events: {
       1: {
         id: 1,
-        group_id: 1
+        groupId: 1
         name: "MSU Final Four Viewing Party",
-        description: "Come watch the Final Four game with fellow Spartans!",
-        location: "New York, NY",
+        details: "Come watch the Final Four game with fellow Spartans!",
+        location: 1,
         date: 06/01/2019
+        startTime: 20:00,
+        endTime: 23:00,
+        rsvpYes: [8, 9, 10],
+        rsvpNo: [13, 12, 11],
+        hostId: 1
       },
       2: {
         id: 1,
         group_id: 1
         name: "Cat meet and greet!",
-        description: "Cat lovers unite! Bring your cat to Delores Park for a meet and greet.",
-        location: "San Francisco, CA",
-        date: 06/07/2019
+        details: "Cat lovers unite! Bring your cat to Delores Park for a meet and greet.",
+        location: 2,
+        startTime: 20:00,
+        endTime: 23:00,
+        date: 06/07/2019,
+        rsvpYes: [1, 2, 3],
+        rsvpNo: [4, 5, 6]
       },
   },
   ui: {
