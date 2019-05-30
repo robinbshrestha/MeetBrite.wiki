@@ -11,6 +11,7 @@
 | updated_at	| datetime      |    not null |
 * index on location_id and name
 * index on email and session_token unique: true
+* location_id references location
 
 ## Groups
 | Column Name       | Data Type| Details  |
@@ -22,7 +23,9 @@
 |description     text         | not null
 | created_at	| datetime      |    not null |
 | updated_at	| datetime      |    not null |
-
+* index on organizer_id and location_id
+* organizer_id references users
+* location_id references location
 
 ## Events
 | Column Name       | Data Type| Details  |
@@ -38,6 +41,10 @@
 |end_time|	datetime|	not null
 |created_at|	datetime|	not null
 |updated_at|	datetime|	not null
+* index on group_id, host_id, location_id
+* group_id references groups
+* host_id references users
+* location_id references location
 
 ## Memberships
 | Column Name       | Data Type| Details  |
@@ -47,6 +54,9 @@
 |group_id|	integer|	not null, indexed, foreign key
 |created_at|	datetime|	not null
 |updated_at|	datetime|	not null
+* index on user_id and group_id
+* user_id references users
+* group_id references groups
 
 ## RSVPS
 | Column Name       | Data Type| Details  |
@@ -57,13 +67,17 @@
 |status|	boolean|	not null, indexed, foreign key
 |created_at|	datetime|	not null
 |updated_at|	datetime|	not null
+* index on user_id, event_id and status
+* user_id references users
+* event_id references events
 
 ## Locations
 | Column Name       | Data Type| Details  |
 | ------------- |-------------| -----|
 |id|	integer|	not null, primary key
-|location|	string|	   not null, indexed, 
+|loc_name|	string|	   not null, indexed, 
 |lat|	float|	not null
 |long|	float|	not null
 |created_at|	datetime|	not null
 |updated_at|	datetime|	not null
+* index on loc_name
